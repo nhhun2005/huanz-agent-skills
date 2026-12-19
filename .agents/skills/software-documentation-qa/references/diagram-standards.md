@@ -1,0 +1,11 @@
+# Diagram standards
+
+- Load `drawio-skill` before creating, editing, or validating diagrams.
+- For implementation-level diagrams, preserve exact identifiers, capitalization, declared types, and relevant signatures from source code. Do not translate class, attribute, or method names. Conceptual models may use domain vocabulary appropriate to their declared abstraction level; do not present them as implementation diagrams.
+- Establish the diagram type, scope, and abstraction level before selecting elements. Include all relationships, participants, operations, constraints, and business rules necessary for that scope; omit irrelevant implementation noise. Split overcrowded diagrams only when consistent with the requested deliverable.
+- Verify UML semantics: generalization and realization triangles point toward the parent/interface; dependency arrows point toward the supplier; composition diamonds are filled and placed at the whole end; shared aggregation uses a hollow diamond only when justified. Do not infer composition merely from a field reference or database foreign key. Verify association navigability and multiplicity from actual constraints and lifecycle rules; do not invent cardinalities. For sequence diagrams, verify lifelines, message order, and relevant alternative/loop fragments.
+- Match existing project diagrams for font, sizes, colors, line styles, spacing, and layout. Inspect the actual reference, not an assumed style. Semantic correctness takes precedence over copying invalid notation; disclose conflicts.
+- Keep only necessary diagram elements, labels, and formal constraints. Move explanatory prose, implementation commentary, and unnecessary notes into the report.
+- Compare old diagrams with current implementation and SRS before reuse. Flag differences between intended and implemented behavior.
+- Review from the perspective of a reader with only the SRS and report. Ensure terminology, boundaries, relationships, and references are understandable without opening source code.
+- Validate editable diagram structure using available tooling, then render and inspect for clipping, overlaps, unreadable text, ambiguous connectors, and missing labels. Structural validity does not establish UML semantic correctness.
